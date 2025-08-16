@@ -9,8 +9,11 @@ We want to analyze Seinfeld scripts using ambient emotion from the [VCSI data](h
 - [VCSI data](https://labmt-simple.readthedocs.io/getting-started.html)
 - [TV Show Transcripts](https://tvshowtranscripts.ourboard.org/viewforum.php?f=1095) - only has Curb, no Seinfeld
 - [TV Scripts DB](https://transcripts.simpleremix.com/script.php/seinfeld-1989-PjE)
+- [Seinfeld Scripts](https://www.seinfeldscripts.com/TheStakeout.htm) Probably this one.
 ## Hosting
 github pages for now, long term goal is to self host.
 ## Page Structure
 - It's markdown for now.
 - Then scrollytelling.
+## Sections
+- Limitations
